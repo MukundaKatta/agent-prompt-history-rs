@@ -1,0 +1,13 @@
+[package]
+name = "agent-prompt-history"
+version = "0.1.0"
+edition = "2021"
+description = "Rolling history buffer for LLM conversation turns"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agent-prompt-history-rs"
+keywords = ["llm", "agent", "history", "conversation", "buffer"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
